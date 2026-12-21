@@ -92,6 +92,7 @@ Status labels: **Petrichor Original** means the entry was created by the list ma
 - [Market Entry](https://github.com/cbrock84/headcount/tree/main/plugins/corporate-strategy/skills/market-entry) - Tests market size, advantage transfer, entry mode, economics, and stopping criteria before committing to expansion. **Reviewed · MIT**.
 - [Marketing Loops](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-loops) - Replaces isolated campaigns with compounding acquisition and distribution systems. **Reviewed · MIT**.
 - [Marketing Plan](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-plan) - Produces an executable, resource-aware GTM roadmap across the customer lifecycle. **Reviewed · MIT**.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [Strategic Alliances](https://github.com/cbrock84/headcount/tree/main/plugins/corporate-strategy/skills/strategic-alliances) - Structures partner, build, or buy choices and the exclusivity, economics, and exit terms that decide whether an alliance produces. **Reviewed · MIT**.
 
 ### Pricing and monetization
